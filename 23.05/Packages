@@ -1,48 +1,48 @@
 Package: luci-app-fwlive
-Version: 0.1.71
+Version: 0.1.72
 Depends: libc, luci-base, logd, jsonfilter, ucode, ucode-mod-fs, ucode-mod-ubus, ucode-mod-uci
 License: Apache-2.0
 Section: luci
 Architecture: all
-Installed-Size: 108236
-Filename: luci-app-fwlive_0.1.71_all.ipk
-Size: 110030
-SHA256sum: 476809cb8ebc67ae74d6ea661b188b615bc9eacf3837d523d61c44c1ada67d85
+Installed-Size: 108157
+Filename: luci-app-fwlive_0.1.72_all.ipk
+Size: 109947
+SHA256sum: a9faff40fc536693297c6fe6719411361924bfa1ddebb258f727b9086bf32a86
 Description:  Live firewall log table (firewall4/nft; iptables-tagged lines still classify) with filters
 
 Package: luci-i18n-fwlive-de
-Version: 261222.58964
+Version: 261222.68253
 Depends: libc, luci-app-fwlive
 License: Apache-2.0
 Section: luci
 Architecture: all
 Installed-Size: 7868
-Filename: luci-i18n-fwlive-de_261222.58964_all.ipk
-Size: 8653
-SHA256sum: 7876b6d9170aa2b9447b29a5557d4675babbc38144d7c6fc467154716be2e5c8
+Filename: luci-i18n-fwlive-de_261222.68253_all.ipk
+Size: 8654
+SHA256sum: a10d8c63439cc53ad978fd82193a7ee259cd9a93767247cf3256ed573174744d
 Description:  Translation for luci-app-fwlive - Deutsch (German)
 
 Package: luci-i18n-fwlive-ru
-Version: 261222.58964
+Version: 261222.68253
 Depends: libc, luci-app-fwlive
 License: Apache-2.0
 Section: luci
 Architecture: all
 Installed-Size: 9113
-Filename: luci-i18n-fwlive-ru_261222.58964_all.ipk
-Size: 9904
-SHA256sum: 5850332c435ef31a5643c16d11f0590636168345d8ed07a36a2261b1f0618a56
+Filename: luci-i18n-fwlive-ru_261222.68253_all.ipk
+Size: 9903
+SHA256sum: b88983dd260015a234d4171af6548a51f302c7b5ad311d605be76f90813316d8
 Description:  Translation for luci-app-fwlive - Русский (Russian)
 
 Package: luci-i18n-fwlive-zh-cn
-Version: 261222.58964
+Version: 261222.68253
 Depends: libc, luci-app-fwlive
 License: Apache-2.0
 Section: luci
 Architecture: all
 Installed-Size: 7597
-Filename: luci-i18n-fwlive-zh-cn_261222.58964_all.ipk
-Size: 8407
-SHA256sum: 62e80b0a156f78ac626e74551a68fbd958dd2f8d63f2a4fb80ed3fcdc75b9573
+Filename: luci-i18n-fwlive-zh-cn_261222.68253_all.ipk
+Size: 8403
+SHA256sum: 3716acba96cfe3d8814092b12629e48cf5c264c1ec0dd22e0eb0bf64797285ad
 Description:  Translation for luci-app-fwlive - 简体中文 (Chinese Simplified)
 
